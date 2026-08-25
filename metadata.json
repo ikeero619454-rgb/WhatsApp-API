@@ -1,0 +1,6 @@
+{
+  "name": "ikeero - Landing Pages Google Ads",
+  "description": "Agencia certificada Google Partner especializada en landing pages de alta conversión optimizadas para campañas de Google Ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
